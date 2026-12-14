@@ -13,3 +13,14 @@
 3. Формирование пакета озвучивания из утверждённых дублей с проверкой критических дефектов.
 4. Приоритизация дефектов озвучивания.
 5. Обработка обращений заказчика и выпуск обновлений.
+
+## Запуск Java-версии
+
+mvn test
+Или запустить VoiceStudioPracticeApplication из IntelliJ IDEA.
+
+Запуск Python-версии
+bash
+cd python_procedural
+python main.py
+python -m pytest -v
